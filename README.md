@@ -1,4 +1,4 @@
-# Consumo da API Banco Inter v2
+# Binaries
 Um exemplo em Delphi para consumo da API do Banco Inter v2 com autenticação OAUTH 2.0
 
 ## Documentação Oficial do Banco Inter
@@ -33,7 +33,7 @@ Conheça mais no nosso blog: <br/>
 ## Licença
 GNU General Public License v3.0 [GNU General][]
 
-[GNU General]: https://raw.githubusercontent.com/delmardelima/Api_BancoInter_v2/main/LICENSE
+[GNU General]: https://raw.githubusercontent.com/delmardelima/Binaries/main/LICENSE
 [YouTube]: https://bit.ly/SeguirCortesDev
 [WhatsApp]: https://wa.me/5597991442486
 [Instagram]: https://www.instagram.com/cortesdevoficial/
