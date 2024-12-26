@@ -1,4 +1,4 @@
-# Binaries
+# MMDocBench
 Um exemplo em Delphi para consumo da API do Banco Inter v2 com autenticação OAUTH 2.0
 
 ## Documentação Oficial do Banco Inter
